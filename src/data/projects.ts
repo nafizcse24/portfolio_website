@@ -1,3 +1,4 @@
+import academicDeadlineTrackerImg from '@/assets/images/academic-deadline-tracker.png'
 import type { ProjectsSectionContent } from '@/types/portfolio'
 
 /**
@@ -16,8 +17,26 @@ export const PROJECTS_CONTENT: ProjectsSectionContent = {
   viewAllHref: null,
   items: [
     {
-      id: 'project-placeholder-1',
-      status: 'placeholder',
+      id: 'academic-deadline-tracker',
+      title: 'Academic Deadline Tracker',
+      description:
+        'A full-stack MERN academic management platform with strict role-based access control (Student, Admin, Super Admin) and an AI Academic Assistant. Admins manage official courses, tasks, and AI-extracted assignment drafts, while students track personal progress, filter urgent deadlines, view analytics, and generate dynamic study breakdowns.',
+      thumbnail: academicDeadlineTrackerImg,
+      thumbnailAlt: 'Academic Deadline Tracker Student Dashboard screenshot',
+      technologies: [
+        'React',
+        'Vite',
+        'Tailwind CSS',
+        'Node.js',
+        'Express.js',
+        'MongoDB',
+        'Mongoose',
+        'JWT',
+        'Gemini AI',
+        'Vercel',
+      ],
+      liveUrl: 'https://academic-deadline-tracker-hks1.vercel.app/',
+      status: 'completed',
     },
     {
       id: 'project-placeholder-2',
