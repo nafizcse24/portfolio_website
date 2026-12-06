@@ -41,20 +41,20 @@ export const PROJECTS_CONTENT: ProjectsSectionContent = {
     },
     {
       id: 'shikor',
-      title: 'Shikor — Discover Local Treasures',
+      title: 'SHIKOR (শিকড়) — Discover Local Treasures',
       description:
-        'A full-stack bilingual e-commerce platform empowering Bangladeshi rural producers to bring authentic regional products to customers nationwide.',
+        'A bilingual e-commerce platform connecting Bangladesh’s rural producers with customers nationwide—showcasing regional specialties, traditional foods, agricultural products, and handicrafts with a Bangla-first storefront, Google OAuth, Cash on Delivery, real-time inventory, atomic checkout, and a role-protected Admin Dashboard.',
       thumbnail: shikorLogoImg,
-      thumbnailAlt: 'Shikor — Discover Local Treasures brand logo',
+      thumbnailAlt: 'SHIKOR (শিকড়) — Discover Local Treasures brand logo',
       technologies: [
         'Next.js 16',
         'TypeScript',
+        'Tailwind CSS v4',
         'Supabase',
         'PostgreSQL',
-        'Full-Stack Development',
-        'E-Commerce',
-        'Admin Dashboard',
+        'Full-Stack E-Commerce',
       ],
+      liveUrl: 'https://vercel.com/nafiz15/agri-web',
       status: 'completed',
     },
     {
