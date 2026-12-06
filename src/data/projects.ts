@@ -1,4 +1,5 @@
 import academicDeadlineTrackerImg from '@/assets/images/portfolio-illustration.png'
+import shikorLogoImg from '@/assets/images/shikor-logo.svg'
 import type { ProjectsSectionContent } from '@/types/portfolio'
 
 /**
@@ -39,8 +40,22 @@ export const PROJECTS_CONTENT: ProjectsSectionContent = {
       status: 'completed',
     },
     {
-      id: 'project-placeholder-2',
-      status: 'placeholder',
+      id: 'shikor',
+      title: 'Shikor — Discover Local Treasures',
+      description:
+        'A full-stack bilingual e-commerce platform empowering Bangladeshi rural producers to bring authentic regional products to customers nationwide.',
+      thumbnail: shikorLogoImg,
+      thumbnailAlt: 'Shikor — Discover Local Treasures brand logo',
+      technologies: [
+        'Next.js 16',
+        'TypeScript',
+        'Supabase',
+        'PostgreSQL',
+        'Full-Stack Development',
+        'E-Commerce',
+        'Admin Dashboard',
+      ],
+      status: 'completed',
     },
     {
       id: 'project-placeholder-3',
