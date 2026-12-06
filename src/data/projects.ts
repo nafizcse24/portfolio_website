@@ -1,4 +1,4 @@
-import academicDeadlineTrackerImg from '@/assets/images/academic-deadline-tracker.png'
+import academicDeadlineTrackerImg from '@/assets/images/portfolio-illustration.png'
 import type { ProjectsSectionContent } from '@/types/portfolio'
 
 /**
