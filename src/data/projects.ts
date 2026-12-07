@@ -54,7 +54,7 @@ export const PROJECTS_CONTENT: ProjectsSectionContent = {
         'PostgreSQL',
         'Full-Stack E-Commerce',
       ],
-      liveUrl: 'https://vercel.com/nafiz15/agri-web',
+      liveUrl: 'https://agri-web-beta.vercel.app/',
       status: 'completed',
     },
     {
